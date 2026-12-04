@@ -1,70 +1,40 @@
-<h1 align="left">Hi 👋, I'm Nahil Rasheed</h1>
-<h3 align="left">A Student, Developer and a Cybersecurity enthusiast.</h3>
+### Hi, I'm Nahil Rasheed 👋
 
-- 🏢 I'm a student studying B.Tech CSE with specialization in Cyber Security @ IIIT Kottayam.
-- 🌱 I’m currently learning **Web Development** and **Cyber Security**
-- ⚡ Web Development | Software Engineering | Cyber Security | Bug Bounty | CTF
+B.Tech CSE (Cyber Security) student at **IIIT Kottayam** — exploring offensive & defensive security, digital forensics, web development, and applied AI.
 
-<a href="https://nahil.xyz"><img src="https://img.shields.io/badge/website-000000?style=for-the-badge"></a>
-<a href="https://nahil.xyz/rss.xml"><img src="https://img.shields.io/badge/RSS-FFA500?style=for-the-badge&logo=rss&logoColor=white"></a>
-<a href="https://www.linkedin.com/in/nahilrasheed"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="https://www.x.com/0xnhl"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
-<a href="https://tryhackme.com/p/0xnhl"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=TryHackMe&logoColor=white"></a>
-<a href="https://profile.hackthebox.com/profile/019dcfa1-babb-73c3-b27c-57a814b804d5"><img src="https://img.shields.io/badge/HackTheBox-111927?style=for-the-badge&logo=Hack%20The%20Box&logoColor=9FEF00"></a>
-<!--<a href="https://hackerone.com/0xnhl?type=user"><img src="https://img.shields.io/badge/Hackerone-494649?style=for-the-badge&logo=hackerone&logoColor=white"></a>-->
-
-<a href="https://tryhackme.com/p/0xnhl" target="_blank">
-  <img src="https://raw.githubusercontent.com/nahilr/nahilr/main/assets/thm_badge.svg" alt="TryHackMe stats">
-</a>
-<a href="https://profile.hackthebox.com/profile/019dcfa1-babb-73c3-b27c-57a814b804d5" target="_blank">
-  <img src="https://raw.githubusercontent.com/nahilr/nahilr/main/assets/htb_badge.svg" alt="hackthebox stats">
-</a>
-
-<h3> 💻 Tech Stack: </h3>
-
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)  
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) 
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)<br>
-![Astro](https://img.shields.io/badge/astro-%232C2052.svg?style=for-the-badge&logo=astro&logoColor=white) 
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) 
-![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) 
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) <br>
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) 
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)<br>
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) 
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) 
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) 
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)<br>
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) 
-![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) 
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) <br>
-![Kali-Linux](https://img.shields.io/badge/-Kali%20Linux-%23557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=Wireshark&logoColor=white)
-![Burpsuite](https://img.shields.io/badge/burpsuite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Metasploit](https://img.shields.io/badge/metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
+[Website](https://nahil.xyz) · [LinkedIn](https://www.linkedin.com/in/nahilrasheed) · [X](https://www.x.com/0xnhl)
 
 ---
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=nahilr&label=views&color=0e75b6&style=flat-square" alt="nahilr" /> </p>
+
+### Stack & Tools
+
+- **Languages:** C, Python, JavaScript, TypeScript, Java, PHP, Bash, PowerShell
+- **Web & Data:** Astro, React, Angular, Node.js, Express, FastAPI, MongoDB, MySQL, Supabase
+- **Cloud & Infra:** Docker, AWS, Cloudflare, Netlify, Oracle, Git, Arduino
+- **Security:** Kali Linux, Burp Suite, Wireshark, Metasploit
+
+---
+
+### Security Profiles
+
+<a href="https://tryhackme.com/p/0xnhl" target="_blank">
+  <img src="https://raw.githubusercontent.com/nahilr/nahilr/main/assets/thm_badge.svg" alt="TryHackMe stats" />
+</a>
+<a href="https://profile.hackthebox.com/profile/019dcfa1-babb-73c3-b27c-57a814b804d5" target="_blank">
+  <img src="https://raw.githubusercontent.com/nahilr/nahilr/main/assets/htb_badge.svg" alt="Hack The Box stats" />
+</a>
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=nahilr&label=views&color=0e75b6&style=flat-square" alt="nahilr" />
+</p>
+
 <details>
-<summary>Stats</summary>
-  
+<summary>GitHub Stats</summary>
+
+<br>
+
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nahilr&theme=dark&animation=draw)
-![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nahilr&theme=dark&animation=draw) 
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nahilr&theme=dark&animation=draw)
 ![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nahilr&theme=dark&animation=draw)
 
 </details>
-<!---
-nahilr/nahilr is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
-  
